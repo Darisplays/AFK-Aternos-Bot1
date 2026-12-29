@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "BHOOT",
   "bot-account": {
-    "username": "BOT01",
+    "username": "BHOOT01",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
-    "port": 63278,
-    "version": "",
+    "ip": "ourss123.aternos.me",
+    "port":22688,
+    "version": "26.1.1",
     "try-creative": false
   },
   "position": {
