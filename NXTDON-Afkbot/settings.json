@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "ourss123.aternos.me",
-    "port":22688,
-    "version": "26.1.1",
+    "ip": "brotersmp.aternos.me",
+    "port":38412,
+    "version": "1.21.10",
     "try-creative": false
   },
   "position": {
